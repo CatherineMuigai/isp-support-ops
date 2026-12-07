@@ -2,7 +2,7 @@
 
 When a connection issue comes in, support needs to know who should investigate and when the customer should hear from them again. This practice case turns an invented ticket log into a shift report with one queue, clear ownership, and the next action for each specialist handoff.
 
-**[Open the sample shift report](sample/shift-report.md)** · **[Read the troubleshooting and handoff guide](triage.md)**
+**[Read the 30-day incident review](incident_review/README.md)** · **[Open the sample shift report](sample/shift-report.md)** · **[Read the troubleshooting and handoff guide](triage.md)**
 
 ## What the report found
 

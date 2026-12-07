@@ -1,0 +1,58 @@
+{
+  "period_start_utc": "2026-11-01 00:00",
+  "period_end_utc": "2026-12-01 00:00",
+  "active_lines": {"Area A": 500, "Area B": 350, "Area C": 275},
+  "incidents": [
+    {
+      "id": "INC-01",
+      "opened_at": "2026-11-02 07:30",
+      "symptom": "Intermittent loss of service",
+      "restore_after_min": 80,
+      "areas": [{"id": "Area A", "affected_lines": 53, "tickets": 9}],
+      "updates": [[15, 45, 42], [42, 75, 77]]
+    },
+    {
+      "id": "INC-02",
+      "opened_at": "2026-11-06 19:15",
+      "symptom": "Shared loss of service across two areas",
+      "restore_after_min": 202,
+      "areas": [
+        {"id": "Area A", "affected_lines": 48, "tickets": 11},
+        {"id": "Area B", "affected_lines": 90, "tickets": 14}
+      ],
+      "updates": [[12, 35, 53], [53, 100, null], [114, 155, 171]]
+    },
+    {
+      "id": "INC-03",
+      "opened_at": "2026-11-12 12:20",
+      "symptom": "Resolver timeouts across several lines",
+      "restore_after_min": 57,
+      "areas": [{"id": "Area C", "affected_lines": 26, "tickets": 7}],
+      "updates": [[8, 30, 30], [30, 55, 50]]
+    },
+    {
+      "id": "INC-04",
+      "opened_at": "2026-11-18 16:45",
+      "symptom": "Repeated drops after a brief recovery",
+      "restore_after_min": 146,
+      "areas": [{"id": "Area B", "affected_lines": 79, "tickets": 21}],
+      "updates": [[6, 35, 49], [49, 90, 90], [95, 120, 121]]
+    },
+    {
+      "id": "INC-05",
+      "opened_at": "2026-11-26 06:10",
+      "symptom": "Localized loss of service",
+      "restore_after_min": 44,
+      "areas": [{"id": "Area A", "affected_lines": 32, "tickets": 6}],
+      "updates": [[10, 30, 27]]
+    },
+    {
+      "id": "INC-06",
+      "opened_at": "2026-11-30 23:20",
+      "symptom": "Persistent loss of service at period end",
+      "restore_after_min": 70,
+      "areas": [{"id": "Area C", "affected_lines": 41, "tickets": 8}],
+      "updates": [[6, 30, null], [27, 45, 48]]
+    }
+  ]
+}
