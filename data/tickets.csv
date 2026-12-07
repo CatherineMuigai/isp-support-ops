@@ -1,0 +1,13 @@
+ticket_id,opened_at,category,scope,priority,symptom,next_check
+ISP-001,2026-12-03 08:00,connectivity,multi-line,P1,Several lines lost service in the same service area,Network Operations checks the incident and confirms the next update time
+ISP-002,2026-12-03 08:15,local-wifi,one-device,P3,One laptop intermittently drops its Wi-Fi connection,Confirm that the laptop stays connected after reconnecting
+ISP-003,2026-12-03 09:00,name-resolution,multi-line,P2,Two lines report websites failing to load by name,Network Operations compares resolver logs at the reported times
+ISP-004,2026-12-03 09:30,portal,multi-line,P2,The test support portal returns HTTP 503,Portal Engineering reviews the error timestamp and checks its service logs
+ISP-005,2026-12-03 10:00,speed,one-line,P3,The customer reports slower evening speeds over Wi-Fi,Request repeat wired measurements and record device and time
+ISP-006,2026-12-03 10:10,connectivity,one-line,P2,All devices on one line lose internet access,Check service status before requesting any equipment restart
+ISP-007,2026-12-03 11:40,local-wifi,one-device,P3,A laptop sees other Wi-Fi networks but misses its usual network,Confirm affected device and whether another device can see the network
+ISP-008,2026-12-03 11:45,portal,one-line,P3,One sign-in attempt times out in the test portal,Retest the approved test portal and record the timestamp
+ISP-009,2026-12-03 06:30,speed,one-line,P3,Wired transfers slow down after a few minutes,Compare repeated wired readings with a permitted baseline
+ISP-010,2026-12-03 07:30,local-wifi,one-device,P3,One device lost access after forgetting a saved Wi-Fi profile,Confirm access after reconnecting without collecting the password
+ISP-011,2026-12-03 11:15,connectivity,multi-line,P1,Three lines report loss of service within ten minutes,Network Operations checks for a shared incident and assigns an incident owner
+ISP-012,2026-12-03 12:10,name-resolution,one-line,P3,A single hostname sometimes fails to resolve,Check whether other permitted hostnames resolve

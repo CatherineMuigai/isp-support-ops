@@ -1,0 +1,32 @@
+ticket_id,event_at,event_kind,team,note
+ISP-001,2026-12-03 08:01,auto_ack,,Automatic receipt sent
+ISP-001,2026-12-03 08:07,reply,,Support acknowledged the reports and set an update expectation
+ISP-001,2026-12-03 08:12,escalate,Network Operations,Three independent reports in one area and a shared incident is suspected
+ISP-001,2026-12-03 09:10,update,,Support confirmed that the incident was under investigation
+ISP-001,2026-12-03 10:20,update,,Support sent a progress update. The cause was still unconfirmed
+ISP-002,2026-12-03 08:46,reply,,Another device had access and the customer agreed to reconnect the affected laptop
+ISP-002,2026-12-03 09:20,resolve,,The customer confirmed that the laptop could browse after reconnecting
+ISP-003,2026-12-03 09:03,auto_ack,,Automatic receipt sent
+ISP-003,2026-12-03 09:35,reply,,Support confirmed that two independent lines reported the symptom
+ISP-003,2026-12-03 09:55,escalate,Network Operations,The assigned resolver timed out on two lines. An approved comparison resolver returned an answer
+ISP-003,2026-12-03 11:30,update,,Support shared the next check-in window
+ISP-004,2026-12-03 09:40,reply,,Support acknowledged the portal error and confirmed internet browsing still worked
+ISP-004,2026-12-03 09:45,escalate,Portal Engineering,HTTP 503 reproduced in the test portal from two approved connections. General browsing worked
+ISP-004,2026-12-03 11:30,auto_ack,,Automated incident bulletin sent
+ISP-005,2026-12-03 10:10,auto_ack,,Automatic receipt sent
+ISP-005,2026-12-03 10:20,inbound,,The customer said wired testing was not yet possible
+ISP-006,2026-12-03 10:29,reply,,Support confirmed the scope and found a relevant known incident
+ISP-006,2026-12-03 10:50,update,,Support told the customer that service was recovering
+ISP-006,2026-12-03 11:05,resolve,,The customer confirmed that service had recovered
+ISP-007,2026-12-03 11:40,auto_ack,,Automatic receipt sent
+ISP-008,2026-12-03 11:46,auto_ack,,Automatic receipt sent
+ISP-008,2026-12-03 11:55,resolve,,The record was closed following recovery without a human message
+ISP-009,2026-12-03 08:35,reply,,Support asked for repeat wired measurements
+ISP-009,2026-12-03 10:05,inbound,,The customer sent a second observation
+ISP-009,2026-12-03 11:00,update,,Support requested one more comparison with background downloads paused
+ISP-010,2026-12-03 07:50,reply,,Support confirmed that only one device was affected
+ISP-010,2026-12-03 08:45,resolve,,The customer confirmed that access returned after reconnecting
+ISP-011,2026-12-03 11:16,auto_ack,,Automatic receipt sent
+ISP-011,2026-12-03 11:20,escalate,Network Operations,Reports span three lines. A shared incident is suspected
+ISP-011,2026-12-03 12:05,reply,,Support acknowledged the shared symptom and set an update expectation
+ISP-012,2026-12-03 12:11,auto_ack,,Automatic receipt sent
